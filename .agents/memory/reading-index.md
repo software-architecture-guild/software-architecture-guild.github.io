@@ -47,8 +47,8 @@ from its review URL when recording book metadata.
 ## Published Book Reviews
 
 For published Software Architecture Guild review URLs, consult the
-[Substack catalog](../../../social-posts/.opencode/memory/substack-index.md).
-Its workspace-relative path is `social-posts/.opencode/memory/substack-index.md`.
+[Substack catalog](../../../social-posts/.agents/memory/substack-index.md).
+Its workspace-relative path is `social-posts/.agents/memory/substack-index.md`.
 
 Match the book by title. When a published review exists, prefer its URL when
 linking to the Guild review from guide content. Maintain review URLs and

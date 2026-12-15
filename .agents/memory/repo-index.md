@@ -6,12 +6,12 @@ Paths below are relative to this repository unless marked as workspace-relative.
 
 ## Content Memory
 
-- `.opencode/memory/reading-index.md` - website-owned book-to-topic mapping for
+- `.agents/memory/reading-index.md` - website-owned book-to-topic mapping for
   guide content. Follow its relative link to the social-posts Substack catalog
   when selecting a published book-review URL.
-- `social-posts/.opencode/memory/substack-index.md` (workspace-relative) - canonical
+- `social-posts/.agents/memory/substack-index.md` (workspace-relative) - canonical
   published Substack article/review URLs, known draft status, and reuse notes.
-- `.opencode/memory/guide-index.md` - website-owned guide information architecture
+- `.agents/memory/guide-index.md` - website-owned guide information architecture
   and content-placement map.
 
 ## Architecture
